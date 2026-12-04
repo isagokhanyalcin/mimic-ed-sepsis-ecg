@@ -1,0 +1,11 @@
+{
+ "n_complete_case": 7886,
+ "auc_base": 0.7746523065248165,
+ "auc_plus_lowvolt": 0.7772838051722514,
+ "p_delong": 0.0657884056683917,
+ "agreement_lowvolt_any_vs_limb": {
+  "limb_positive": 656,
+  "any_positive": 1327
+ },
+ "missing_any_covariate_pct": 30.5
+}

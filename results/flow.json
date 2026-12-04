@@ -1,0 +1,13 @@
+{
+ "ed_stays": 425011,
+ "adult": 425011,
+ "admitted": 202990,
+ "not_transfer_in": 184710,
+ "suspected_infection": 55037,
+ "sepsis_primary": 27628,
+ "sepsis_with_ed_ecg": 16081,
+ "not_paced": 15529,
+ "valid_axes": 15250,
+ "first_visit_per_patient": 11343,
+ "deaths_30d_first_visit": 1576
+}

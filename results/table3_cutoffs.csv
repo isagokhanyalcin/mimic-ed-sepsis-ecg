@@ -1,0 +1,3 @@
+cut-off,"positive, n",sensitivity,specificity,"mortality if positive, %","mortality if negative, %"
+> 90°,3315,40.3,72.6,19.2,11.7
+> PTB-XL+ age/sex limit,4160,47.5,65.1,18.0,11.5

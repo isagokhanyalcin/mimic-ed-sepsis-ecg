@@ -1,0 +1,31 @@
+threshold,model,net_benefit
+0.05,base,0.0717
+0.05,base+ECG,0.0711
+0.05,treat all,0.0619
+0.1,base,0.0464
+0.1,base+ECG,0.0476
+0.1,treat all,0.0098
+0.15,base,0.0296
+0.15,base+ECG,0.0307
+0.15,treat all,-0.0485
+0.2,base,0.0209
+0.2,base+ECG,0.0217
+0.2,treat all,-0.114
+0.25,base,0.0146
+0.25,base+ECG,0.016
+0.25,treat all,-0.1883
+0.3,base,0.0098
+0.3,base+ECG,0.0107
+0.3,treat all,-0.2731
+0.35,base,0.006
+0.35,base+ECG,0.0079
+0.35,treat all,-0.3711
+0.4,base,0.0038
+0.4,base+ECG,0.0036
+0.4,treat all,-0.4853
+0.45,base,0.0004
+0.45,base+ECG,0.0007
+0.45,treat all,-0.6204
+0.5,base,-0.0005
+0.5,base+ECG,-0.0004
+0.5,treat all,-0.7824

@@ -1,0 +1,26 @@
+{
+ "n": 11343,
+ "deaths30": 1576,
+ "covariates_dropped_constant": [],
+ "discrimination": {
+  "n_complete_case": 7886,
+  "events": 858,
+  "auc_base": 0.7746523065248165,
+  "auc_plus_ecg": 0.7777353788309964,
+  "p_delong": 0.061848224085502786,
+  "base_optimism_corrected": {
+   "auc": 0.7703930099122311,
+   "calibration_slope": 0.9774197962503574,
+   "B_ok": 200
+  },
+  "plus_ecg_optimism_corrected": {
+   "auc": 0.7736655947258411,
+   "calibration_slope": 0.9783703378580468,
+   "B_ok": 200
+  }
+ },
+ "flow_from_cohort_file": {
+  "visits": 15250,
+  "patients": 11343
+ }
+}

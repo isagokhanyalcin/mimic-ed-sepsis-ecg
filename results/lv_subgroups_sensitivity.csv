@@ -1,0 +1,17 @@
+subgroup,n,events,exposed,OR,lo,hi
+QRS < 120 ms,6674,679,385,1.89,1.42,2.52
+QRS >= 120 ms,1212,179,27,1.45,0.58,3.59
+Sinus/other rhythm,6827,697,308,2.21,1.63,3.0
+AF/flutter,1059,161,104,0.87,0.47,1.63
+Age < 65,3132,245,139,1.52,0.89,2.59
+Age >= 65,4754,613,273,1.99,1.45,2.74
+Shock (pressor or lactate >= 4),1559,334,124,1.54,1.01,2.37
+No shock,6327,524,288,1.99,1.41,2.82
+Women,3714,410,164,1.9,1.25,2.91
+Men,4172,448,248,1.82,1.28,2.58
+Sensitivity: ICD sepsis codes,1988,346,134,1.81,1.18,2.77
+Sensitivity: ECG within 3 h,7206,803,386,1.8,1.36,2.38
+Sensitivity: no bundle branch block,7270,768,397,1.93,1.46,2.54
+Sensitivity: adjusted also for frontal QRS-T angle,7886,858,412,1.84,1.41,2.41
+Sensitivity: adjusted also for heart rate on ECG,7885,858,412,1.79,1.37,2.35
+"Sensitivity: all visits, cluster-robust",10776,1172,560,1.96,1.55,2.48

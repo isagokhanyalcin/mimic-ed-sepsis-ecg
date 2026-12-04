@@ -1,0 +1,9 @@
+exposure,outcome,n,events,exposed,OR,lo,hi
+low_volt,death30,7886,858,412,1.83,1.4,2.4
+low_volt,death_hosp,7886,533,412,1.98,1.46,2.7
+low_volt,icu48,7886,2965,412,1.58,1.28,1.96
+low_volt,pressor48,7886,1073,412,1.66,1.29,2.14
+low_volt_any,death30,7886,858,865,1.42,1.15,1.76
+low_volt_any,death_hosp,7886,533,865,1.45,1.13,1.87
+low_volt_any,icu48,7886,2965,865,1.41,1.21,1.64
+low_volt_any,pressor48,7886,1073,865,1.4,1.15,1.69

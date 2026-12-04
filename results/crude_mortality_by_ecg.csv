@@ -1,0 +1,14 @@
+variable,level,n,deaths,mortality_pct
+frontal QRS-T angle,0-45,5471,609,11.1
+frontal QRS-T angle,45-90,2557,332,13.0
+frontal QRS-T angle,90-135,1549,243,15.7
+frontal QRS-T angle,135-150,543,98,18.0
+frontal QRS-T angle,150-180,1223,294,24.0
+"low voltage, limb leads",0,10687,1408,13.2
+"low voltage, limb leads",1,656,168,25.6
+"low voltage, any",0,10016,1309,13.1
+"low voltage, any",1,1327,267,20.1
+joint,"low voltage=0, angle>90=0",7572,847,11.2
+joint,"low voltage=0, angle>90=1",3115,561,18.0
+joint,"low voltage=1, angle>90=0",456,94,20.6
+joint,"low voltage=1, angle>90=1",200,74,37.0

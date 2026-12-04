@@ -1,0 +1,13 @@
+exposure,model,OR,lo,hi,p
+Angle per 10°,unadjusted,1.06,1.05,1.07,1.658460419219154e-32
+Angle per 10°,adjusted,1.02,1.01,1.04,5.8613845147557084e-05
+Angle > 90°,unadjusted,1.78,1.6,1.99,5.984294724731606e-25
+Angle > 90°,adjusted,1.24,1.09,1.41,0.001123510000246109
+Angle above PTB-XL+ age/sex limit,unadjusted,1.68,1.51,1.87,1.948148251705976e-21
+Angle above PTB-XL+ age/sex limit,adjusted,1.25,1.11,1.41,0.000386882000117466
+"Low QRS voltage, limb leads",unadjusted,2.27,1.89,2.73,2.7048013183034416e-18
+"Low QRS voltage, limb leads",adjusted,1.74,1.42,2.13,9.964582906344968e-08
+"Low QRS voltage, any statement",unadjusted,1.68,1.45,1.94,4.628372767917708e-12
+"Low QRS voltage, any statement",adjusted,1.35,1.15,1.58,0.00029671716423766546
+Angle 45-90 vs <=45,adjusted,1.02,0.87,1.19,0.8160964528847072
+Angle >90 vs <=45,adjusted,1.25,1.08,1.44,0.002248071953453552

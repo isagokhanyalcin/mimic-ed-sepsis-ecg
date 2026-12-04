@@ -1,0 +1,15 @@
+,No low voltage,Low voltage
+n,10687,656
+age,68.0 (56.0-80.0),70.0 (61.0-81.2)
+women,5072 (47.5),281 (42.8)
+Charlson,3.0 (1.0-5.0),3.0 (2.0-5.0)
+lactate,2.3 (1.7-3.0),2.2 (1.7-3.3)
+triage SBP,125.0 (107.0-144.0),113.0 (98.0-130.0)
+heart rate on ECG,92.0 (77.0-109.1),95.1 (79.1-111.1)
+QRS duration,94.0 (85.0-107.0),92.0 (84.0-102.0)
+frontal QRS-T angle,48.0 (20.0-103.0),52.5 (24.0-102.0)
+AF/flutter,1415 (13.2),177 (27.0)
+vasopressor (sepsis window),1855 (17.4),208 (31.7)
+invasive ventilation (sepsis window),1849 (17.3),169 (25.8)
+ICU within 48 h,4751 (44.5),407 (62.0)
+30-day death,1408 (13.2),168 (25.6)

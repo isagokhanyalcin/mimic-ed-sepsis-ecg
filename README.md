@@ -1,6 +1,6 @@
 # Low QRS voltage and the frontal QRS-T angle on the first emergency department ECG and 30-day mortality in sepsis (MIMIC-IV-ED)
 
-Analysis code for the cohort study by Yalçın, Hatip and Oğuzlar (Süleyman Demirel University, Isparta, Türkiye).
+Analysis code for the cohort study by Yalçın, Hatip, Oğuzlar and Uyan (Süleyman Demirel University and Isparta City Hospital, Isparta, Türkiye).
 
 The study uses MIMIC-IV v3.1, MIMIC-IV-ED v2.2 and MIMIC-IV-ECG v1.0 from PhysioNet. These are credentialed datasets and are **not** included here. Nothing in this repository contains row-level data.
 

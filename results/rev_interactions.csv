@@ -1,0 +1,11 @@
+exposure,modifier,ratio_of_OR_complete_case,p_interaction_complete_case,ratio_of_OR_MI,lo_MI,hi_MI,p_interaction_MI
+"Low QRS voltage, limb leads",Atrial fibrillation or flutter vs other rhythms,0.42,0.011315036939623513,0.715,0.454,1.127,0.14877620980740586
+"Low QRS voltage, limb leads",QRS >= 120 vs < 120 ms,0.85,0.7434276371737336,1.109,0.588,2.089,0.7492118422793017
+"Low QRS voltage, limb leads",Age >= 65 vs < 65 years,1.2,0.5523753089625798,1.089,0.695,1.705,0.7104044946163031
+"Low QRS voltage, limb leads",Shock vs no shock,0.75,0.3037474975337159,0.929,0.616,1.399,0.7229354624615387
+"Low QRS voltage, limb leads",Women vs men,1.02,0.9395426647390482,1.062,0.709,1.59,0.7709048619057307
+Angle per 10°,Atrial fibrillation or flutter vs other rhythms,1.03,0.1193604789893181,1.023,0.996,1.05,0.09655932187889317
+Angle per 10°,QRS >= 120 vs < 120 ms,1.0,0.7915233347928387,0.991,0.966,1.016,0.4813498093031594
+Angle per 10°,Age >= 65 vs < 65 years,1.01,0.6599630888142143,0.997,0.973,1.021,0.7978707246086183
+Angle per 10°,Shock vs no shock,1.02,0.16714339158312952,1.007,0.985,1.029,0.5481746096610711
+Angle per 10°,Women vs men,1.01,0.40876667500663777,1.014,0.993,1.035,0.18132076254945437

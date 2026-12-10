@@ -1,0 +1,31 @@
+threshold,model,net_benefit
+0.05,triage,0.0634
+0.05,triage+ECG,0.0637
+0.05,treat all,0.0606
+0.1,triage,0.0307
+0.1,triage+ECG,0.033
+0.1,treat all,0.0085
+0.15,triage,0.0116
+0.15,triage+ECG,0.0153
+0.15,treat all,-0.0499
+0.2,triage,0.0051
+0.2,triage+ECG,0.0044
+0.2,treat all,-0.1155
+0.25,triage,0.0031
+0.25,triage+ECG,0.0022
+0.25,treat all,-0.1899
+0.3,triage,0.0004
+0.3,triage+ECG,0.0008
+0.3,treat all,-0.2748
+0.35,triage,-0.0007
+0.35,triage+ECG,0.0001
+0.35,treat all,-0.3729
+0.4,triage,-0.0002
+0.4,triage+ECG,0.0002
+0.4,treat all,-0.4873
+0.45,triage,-0.0003
+0.45,triage+ECG,-0.0
+0.45,treat all,-0.6225
+0.5,triage,-0.0003
+0.5,triage+ECG,0.0
+0.5,treat all,-0.7848

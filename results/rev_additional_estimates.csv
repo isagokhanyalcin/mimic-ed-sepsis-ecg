@@ -1,0 +1,7 @@
+exposure,adjustment,OR,lo,hi,p
+"Low QRS voltage, limb leads",triage variables only,1.838,1.517,2.227,5.376729851236772e-10
+Angle per 10°,triage variables only,1.037,1.026,1.047,3.856948846541983e-12
+"Low QRS voltage, limb leads","full covariates, 50 imputations",1.734,1.415,2.125,1.1408892675823633e-07
+Angle per 10°,"full covariates, 50 imputations",1.024,1.012,1.036,6.18948258981517e-05
+"Low QRS voltage, limb leads","Cox, adjusted (MI)",1.64,1.39,1.93,4.619117924094359e-09
+Angle per 10°,"Cox, adjusted (MI)",1.02,1.01,1.03,2.1259890977095428e-06

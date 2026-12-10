@@ -1,0 +1,5 @@
+comparison,n,events,auc_0,auc_1,delta_auc,delta_lo,delta_hi,p_delong,auc_0_corrected,auc_1_corrected,cal_intercept_0,cal_slope_0,cal_intercept_1,cal_slope_1
+Full clinical model vs + angle and low voltage,7886,858,0.7747,0.7777,0.0031,0.0007,0.007,0.061848224085502786,0.7716,0.7742,0.002,0.984,-0.001,0.979
+Full clinical model vs + low voltage,7886,858,0.7747,0.7773,0.0026,0.0006,0.0057,0.0657884056683917,0.7704,0.7746,-0.002,0.974,0.0,0.984
+Triage model vs + angle and low voltage,8912,959,0.6735,0.6845,0.011,0.0051,0.019,0.0016732823759468673,0.6713,0.6807,-0.004,0.979,0.003,0.971
+"Triage model vs + angle, low voltage, AF and QRS duration",8912,959,0.6735,0.6847,0.0112,0.0055,0.0201,0.0014033254267210552,0.6703,0.6803,0.002,0.977,0.004,0.968

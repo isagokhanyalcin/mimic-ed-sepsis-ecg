@@ -4,6 +4,9 @@ Analysis code for the cohort study by Yalçın, Hatip, Oğuzlar and Uyan (Süley
 
 The study uses MIMIC-IV v3.1, MIMIC-IV-ED v2.2 and MIMIC-IV-ECG v1.0 from PhysioNet. These are credentialed datasets and are **not** included here. Nothing in this repository contains row-level data.
 
+## Status
+Manuscript submitted to *Internal and Emergency Medicine* (December 2026). The `results/` folder holds the aggregate output behind every number in the manuscript and supplement, including the two rounds of review analyses (`rev_` and `rev2_` files).
+
 ## Requirements
 Python 3.12 or later, then `pip install -r requirements.txt`.
 

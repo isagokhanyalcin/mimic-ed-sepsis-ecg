@@ -14,6 +14,7 @@ python scripts/01_build_cohort.py D:/mimic work results      # builds work/cohor
 python scripts/02_analysis.py work results                   # main and secondary analyses, aggregate tables only
 python scripts/03_lowvoltage_extra.py work results           # additional low-voltage analyses
 python scripts/05_revision_analyses.py work results           # interactions, spline tests, triage model, Cox, imputation checks
+python scripts/06_revision2_analyses.py work results          # DeLong CIs, triage + ECG base model, bounded imputation
 python scripts/04_figures.py results figures                 # manuscript figures from the aggregate tables
 ```
 `charlson.py` holds the Quan ICD-9/ICD-10 Charlson coding and the ICD sepsis codes.

@@ -1,0 +1,10 @@
+variable,observed_n,observed_outside_n,observed_outside_pct,imputed_n_per_set,imputed_outside_pct,imputed_below_pct,imputed_above_pct,imputed_outside_pct_of_all_values,imputed_min,imputed_max
+hr10,9710,<10,<10 values,1633,0.04,0.04,0.0,0.01,1.47,21.25
+rr_tri,9478,<10,<10 values,1865,0.05,0.05,0.0,0.01,1.85,42.34
+sbp10,9698,21,0.22,1645,0.22,0.22,0.0,0.03,-0.61,23.69
+temp,9290,16,0.17,2053,0.01,0.0,0.01,0.0,86.8,110.66
+spo2,9476,<10,<10 values,1867,42.63,0.22,42.41,7.02,26.96,161.7
+acuity,10566,<10,<10 values,777,13.06,13.06,0.0,0.89,-1.26,4.51
+lactate_6h,10305,<10,<10 values,1038,11.86,11.86,0.0,1.09,-4.66,10.27
+creat_6h,11098,<10,<10 values,245,16.73,16.73,0.0,0.36,-4.71,8.15
+qrsd10,11343,<10,<10 values,0,,,,,,

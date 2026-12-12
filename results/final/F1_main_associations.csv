@@ -1,0 +1,28 @@
+exposure,term,model,n,OR,lo,hi,p
+Angle per 10°,fq10,unadjusted (observed data),11343,1.06,1.05,1.07,1.6501286176842636e-32
+Angle per 10°,fq10,triage-adjusted (MI),11343,1.04,1.03,1.05,2.766752793765314e-11
+Angle per 10°,fq10,fully adjusted (MI),11343,1.02,1.01,1.04,3.737065068054721e-05
+Angle > 90°,fq_gt90,unadjusted (observed data),11343,1.78,1.6,1.99,5.98429472473144e-25
+Angle > 90°,fq_gt90,triage-adjusted (MI),11343,1.4,1.24,1.57,2.9175283920824505e-08
+Angle > 90°,fq_gt90,fully adjusted (MI),11343,1.25,1.1,1.42,0.0008379059763258856
+Angle above PTB-XL+ age/sex limit,fq_gt_ref,unadjusted (observed data),11343,1.68,1.51,1.87,1.9481482517059713e-21
+Angle above PTB-XL+ age/sex limit,fq_gt_ref,triage-adjusted (MI),11343,1.41,1.26,1.57,3.5866408169119564e-09
+Angle above PTB-XL+ age/sex limit,fq_gt_ref,fully adjusted (MI),11343,1.26,1.12,1.43,0.00022598298241095934
+Angle categories (ref <= 45°),fq_4590,unadjusted (observed data),11343,1.19,1.03,1.37,0.016311993016716615
+Angle categories (ref <= 45°),fq_gt90,unadjusted (observed data),11343,1.89,1.68,2.13,4.33781308869647e-25
+Angle categories (ref <= 45°),fq_4590,triage-adjusted (MI),11343,1.09,0.94,1.26,0.25725081860398685
+Angle categories (ref <= 45°),fq_gt90,triage-adjusted (MI),11343,1.44,1.26,1.64,3.78263545493428e-08
+Angle categories (ref <= 45°),fq_4590,fully adjusted (MI),11343,1.03,0.88,1.2,0.7191957220556854
+Angle categories (ref <= 45°),fq_gt90,fully adjusted (MI),11343,1.26,1.09,1.45,0.0014580306182512051
+"Low voltage, limb-lead statement",low_volt,unadjusted (observed data),11343,2.27,1.89,2.73,2.700786500892552e-18
+"Low voltage, limb-lead statement",low_volt,triage-adjusted (MI),11343,1.78,1.46,2.16,6.957695697545175e-09
+"Low voltage, limb-lead statement",low_volt,fully adjusted (MI),11343,1.69,1.38,2.08,4.6937614290271093e-07
+"Low voltage, any statement",low_volt_any,unadjusted (observed data),11343,1.68,1.45,1.94,4.625615805696498e-12
+"Low voltage, any statement",low_volt_any,triage-adjusted (MI),11343,1.42,1.21,1.65,1.0223263091315596e-05
+"Low voltage, any statement",low_volt_any,fully adjusted (MI),11343,1.32,1.12,1.55,0.0009487418102395123
+Joint model: angle per 10° and limb-lead low voltage,fq10,unadjusted (observed data),11343,1.06,1.05,1.07,1.657236206924368e-32
+Joint model: angle per 10° and limb-lead low voltage,low_volt,unadjusted (observed data),11343,2.28,1.9,2.75,2.9486283940268598e-18
+Joint model: angle per 10° and limb-lead low voltage,fq10,triage-adjusted (MI),11343,1.04,1.03,1.05,1.3812576521487412e-11
+Joint model: angle per 10° and limb-lead low voltage,low_volt,triage-adjusted (MI),11343,1.8,1.48,2.19,3.3545020782659214e-09
+Joint model: angle per 10° and limb-lead low voltage,fq10,fully adjusted (MI),11343,1.02,1.01,1.04,3.3969819449959467e-05
+Joint model: angle per 10° and limb-lead low voltage,low_volt,fully adjusted (MI),11343,1.7,1.38,2.08,4.2987996866015463e-07

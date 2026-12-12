@@ -1,0 +1,10 @@
+model,exposure,n,deaths30,OR,CI_lo,CI_hi,p
+description,"Frontal angle, median (IQR)",11047,1514,47.0 (20.0-101.0),,,
+description,"Spatial angle, median (IQR)",11047,1514,76.6 (43.6-124.3),,,
+description,"Spearman rho, frontal vs spatial",11047,1514,0.666,,,
+"Frontal QRS-T angle (machine), per 10°","Frontal QRS-T angle (machine), per 10°",11047,1514,1.024,1.012,1.036,7.536402220939985e-05
+"Spatial QRS-T angle (Kors), per 10°","Spatial QRS-T angle (Kors), per 10°",11047,1514,1.035,1.02,1.049,1.5209081485188604e-06
+"Frontal QRS-T angle, per SD","Frontal QRS-T angle, per SD",11047,1514,1.133,1.065,1.205,7.536402220939863e-05
+"Spatial QRS-T angle, per SD","Spatial QRS-T angle, per SD",11047,1514,1.175,1.1,1.255,1.5209081485188943e-06
+"Frontal QRS-T angle, per SD + Spatial QRS-T angle, per SD","Frontal QRS-T angle, per SD",11047,1514,1.049,0.969,1.136,0.23800348820368758
+"Frontal QRS-T angle, per SD + Spatial QRS-T angle, per SD","Spatial QRS-T angle, per SD",11047,1514,1.138,1.046,1.238,0.0026130503612959203

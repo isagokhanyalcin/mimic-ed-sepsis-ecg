@@ -7,3 +7,4 @@ statsmodels==0.15.0
 scikit-learn==1.9.1
 patsy==1.0.3
 requests==2.34.2
+wfdb>=4.1  # waveform scripts only

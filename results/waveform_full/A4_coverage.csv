@@ -1,0 +1,6 @@
+step,n
+First-visit cohort with an ED ECG,11343
+Waveform file found in MIMIC-IV-ECG record list,11343
+Waveform read and QRS measured,11307
+Spatial QRS-T angle measured,11047
+"Measured share of cohort, %",99.7

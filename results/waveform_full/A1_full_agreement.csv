@@ -1,0 +1,13 @@
+measure,value
+n measured,11307
+"Device statement positive, n",653
+"Measured limb-lead low voltage (all limb leads < 0.5 mV), n",898
+TP / FP / FN / TN,478 / 175 / 420 / 10234
+Cohen kappa,0.589
+"Prevalence, statement, %",5.8 (5.4-6.2)
+"Prevalence, measured, %",7.9 (7.5-8.5)
+"Sensitivity of statement, %",53.2 (50.0-56.5)
+"Specificity of statement, %",98.3 (98.1-98.5)
+"PPV of statement, %",73.2 (69.7-76.5)
+"NPV of statement, %",96.1 (95.7-96.4)
+"Prevalence, measured precordial low voltage (all < 1.0 mV), %",9.3 (8.7-9.8)

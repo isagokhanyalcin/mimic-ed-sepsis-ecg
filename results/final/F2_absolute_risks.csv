@@ -1,0 +1,3 @@
+exposure,n,crude_risk_exposed_pct,crude_risk_unexposed_pct,std_risk_exposed_pct,std_risk_exposed_ci,std_risk_unexposed_pct,std_risk_unexposed_ci,risk_difference_pct,rd_ci,risk_ratio,rr_ci
+"Low voltage, limb-lead statement",11343,25.6,13.2,19.6,17.0-22.0,13.5,12.8-14.1,6.2,3.5-8.7,1.46,1.26-1.68
+Angle > 90°,11343,19.2,11.7,15.4,14.2-16.6,13.1,12.3-13.9,2.3,0.9-3.7,1.18,1.07-1.30

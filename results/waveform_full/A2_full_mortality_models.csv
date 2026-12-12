@@ -1,0 +1,6 @@
+model,exposure,n,deaths30,OR,CI_lo,CI_hi,p
+Device limb-lead low-voltage statement,Device limb-lead low-voltage statement,11307,1566,1.692,1.379,2.077,4.878977589497425e-07
+Measured limb-lead low voltage (< 0.5 mV),Measured limb-lead low voltage (< 0.5 mV),11307,1566,1.531,1.279,1.834,3.578156642059689e-06
+Device limb-lead low-voltage statement + Measured limb-lead low voltage (< 0.5 mV),Device limb-lead low-voltage statement,11307,1566,1.438,1.107,1.868,0.006521291330024758
+Device limb-lead low-voltage statement + Measured limb-lead low voltage (< 0.5 mV),Measured limb-lead low voltage (< 0.5 mV),11307,1566,1.261,1.002,1.588,0.04843553637209166
+"Mean limb-lead QRS amplitude, per 0.2 mV lower","Mean limb-lead QRS amplitude, per 0.2 mV lower",11307,1566,1.11,1.063,1.159,2.4955235459769757e-06

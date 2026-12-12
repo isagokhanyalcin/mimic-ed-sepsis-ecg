@@ -1,0 +1,13 @@
+criterion,n,pct
+od_lactate,7685,67.8
+od_sbp,2676,23.6
+od_pressor,2063,18.2
+od_creat,2569,22.6
+od_bili,1540,13.6
+od_plt,1962,17.3
+od_vent,2018,17.8
+lactate >= 2 mmol/L as the only criterion,3721,32.8
+one criterion only,6345,55.9
+two or more criteria,4998,44.1
+Low-voltage OR excluding lactate-only patients (MI),7622,1.58 (1.26-1.97)
+Angle per 10° OR excluding lactate-only patients (MI),7622,1.03 (1.01-1.04)

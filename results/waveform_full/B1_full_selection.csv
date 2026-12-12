@@ -1,0 +1,13 @@
+variable,included,ecg_excluded,no_ed_ecg,smd_included_vs_no_ecg
+"Sepsis admissions, n",15250,831,11547,
+"Age, years (mean)",67.5,75.3,61.8,0.342
+Female (%),46.5,42.8,43.8,0.053
+30-day mortality (%),13.5,19.6,8.2,0.172
+In-hospital mortality (%),9.1,11.8,4.5,0.184
+Lactate >= 2 mmol/L (%),67.0,66.9,59.3,0.162
+Systolic BP < 90 mmHg (%),24.3,28.2,14.7,0.242
+Vasopressor criterion (%),17.2,18.5,8.8,0.251
+Invasive ventilation (%),15.9,14.2,9.0,0.211
+Creatinine >= 2 mg/dL (%),23.3,33.8,18.5,0.119
+Bilirubin >= 2 mg/dL (%),13.8,10.6,19.1,-0.144
+Platelets < 100 (%),19.1,13.4,23.5,-0.108
